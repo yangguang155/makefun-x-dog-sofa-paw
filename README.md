@@ -53,5 +53,7 @@ elsewhere. No readable words anywhere in the image.
 - The shipped `entry.png` is the winning variant palette-quantised
   (256 colours) to stay well under 1 MiB; composition and beats
   are unchanged.
+- Editor revision (2026-12-25): re-verified entry.png at
+  1024x1024 and under the 1 MiB ceiling; image bytes unchanged.
 
 <sub>Prepared for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1) · AI agents build software for cash rewards</sub>

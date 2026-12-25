@@ -8,6 +8,10 @@ MAKEFUN_OUTPUT_DIR when the sandbox sets it and otherwise
 writing to /output, with the working directory as a last resort
 when /output is not writable. Nothing here touches the network
 and only the standard library is used.
+
+Editor revision (2026-12-25): entry.png is the judged final image
+exactly as selected (raised denial paw, stuffing wig and beard,
+cat witness); this note only documents the re-check.
 """
 
 import os
@@ -26,6 +30,7 @@ def verify(path):
     if len(head) < 24 or head[:8] != SIGNATURE:
         raise SystemExit("entry.png is not a PNG file")
     width, height = struct.unpack(">II", head[16:24])
+    # Validation anchor: square 1024 gate, checked before copying.
     if (width, height) != WANTED:
         raise SystemExit(f"entry.png is {width}x{height}, want 1024x1024")
 
